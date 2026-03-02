@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/algo_uni/algo_uni.iml" filepath="$PROJECT_DIR$/algo_uni/algo_uni.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_10/lec_10.iml" filepath="$PROJECT_DIR$/lec_10/lec_10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_11/lec_11.iml" filepath="$PROJECT_DIR$/lec_11/lec_11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_14/lec_14.iml" filepath="$PROJECT_DIR$/lec_14/lec_14.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_17/lec_17.iml" filepath="$PROJECT_DIR$/lec_17/lec_17.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_20/lec_20.iml" filepath="$PROJECT_DIR$/lec_20/lec_20.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_21_recurion_1/lec_21_recurion_1.iml" filepath="$PROJECT_DIR$/lec_21_recurion_1/lec_21_recurion_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_21_recurion_1/src/lec_23/lec_23.iml" filepath="$PROJECT_DIR$/lec_21_recurion_1/src/lec_23/lec_23.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_25_recursionBacktracking/lec_25_recursionBacktracking.iml" filepath="$PROJECT_DIR$/lec_25_recursionBacktracking/lec_25_recursionBacktracking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_26/lec_26.iml" filepath="$PROJECT_DIR$/lec_26/lec_26.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_27/lec_27.iml" filepath="$PROJECT_DIR$/lec_27/lec_27.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_28/lec_28.iml" filepath="$PROJECT_DIR$/lec_28/lec_28.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_29OOPs/lec_29OOPs.iml" filepath="$PROJECT_DIR$/lec_29OOPs/lec_29OOPs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_3/lec_3.iml" filepath="$PROJECT_DIR$/lec_3/lec_3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_30_oops_stack_queue/lec_30_oops_stack_queue.iml" filepath="$PROJECT_DIR$/lec_30_oops_stack_queue/lec_30_oops_stack_queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_31_inheritance/lec_31_inheritance.iml" filepath="$PROJECT_DIR$/lec_31_inheritance/lec_31_inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_33_stackQPS/lec_33_stackQPS.iml" filepath="$PROJECT_DIR$/lec_33_stackQPS/lec_33_stackQPS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_36_linkedList/lec_36_linkedList.iml" filepath="$PROJECT_DIR$/lec_36_linkedList/lec_36_linkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_38_BinaryTree/lec_38_BinaryTree.iml" filepath="$PROJECT_DIR$/lec_38_BinaryTree/lec_38_BinaryTree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_4/lec_4.iml" filepath="$PROJECT_DIR$/lec_4/lec_4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_41_oops_part2/lec_41_oops_part2.iml" filepath="$PROJECT_DIR$/lec_41_oops_part2/lec_41_oops_part2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lec_7/lec_7.iml" filepath="$PROJECT_DIR$/lec_7/lec_7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/revisionSampoornaDSA.iml" filepath="$PROJECT_DIR$/revisionSampoornaDSA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/twoDArrayAssignment/twoDArrayAssignment.iml" filepath="$PROJECT_DIR$/twoDArrayAssignment/twoDArrayAssignment.iml" />
+    </modules>
+  </component>
+</project>
